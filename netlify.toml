@@ -1,0 +1,211 @@
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Strict-Transport-Security = "max-age=31536000"
+    Content-Security-Policy-Report-Only = "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://almongunteracademy.thinkific.com https://amzn.to https://api.follow.it https://beta.face4kids.org https://cdn.jotfor.ms https://cdnjs.cloudflare.com https://code.jquery.com https://firstcoast.life https://form.jotform.com https://s.ytimg.com https://theworkingwarrior.com https://www.almongunterexperience.com https://www.cuongnhu.com https://www.facebook.com https://www.gonzosystems.com https://www.guidestar.org https://www.instagram.com https://www.jacksonville.com https://www.jotform.com https://www.montessoritides.com https://www.paypal.com https://www.paypalobjects.com https://www.theworkingwarrior.com https://www.ticketmaster.com https://www.w3.org https://www.youtube-nocookie.com https://www.youtube.com https://www.zeffy.com https://youtu.be; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jotfor.ms https://cdnjs.cloudflare.com https://form.jotform.com https://www.zeffy.com; style-src-attr 'unsafe-inline'; img-src 'self' data: blob: https://almongunteracademy.thinkific.com https://amzn.to https://api.follow.it https://beta.face4kids.org https://cdn.jotfor.ms https://cdnjs.cloudflare.com https://code.jquery.com https://files.jotform.com https://firstcoast.life https://form.jotform.com https://i.ytimg.com https://theworkingwarrior.com https://www.almongunterexperience.com https://www.cuongnhu.com https://www.facebook.com https://www.gonzosystems.com https://www.guidestar.org https://www.instagram.com https://www.jacksonville.com https://www.montessoritides.com https://www.paypal.com https://www.paypalobjects.com https://www.theworkingwarrior.com https://www.ticketmaster.com https://www.w3.org https://www.youtube.com https://www.zeffy.com https://youtu.be https://yt3.ggpht.com; font-src 'self' data:; frame-src https://form.jotform.com https://www.jotform.com https://www.paypal.com https://www.youtube-nocookie.com https://www.youtube.com https://www.zeffy.com; connect-src 'self' https://api.jotform.com https://cdn.jotfor.ms https://form.jotform.com https://noembed.com https://submit.jotform.com https://vimeo.com https://www.jotform.com https://www.paypal.com https://www.youtube.com https://www.zeffy.com; media-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self' https://form.jotform.com https://submit.jotform.com https://www.jotform.com https://www.zeffy.com https://www.paypal.com"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[redirects]]
+  from = "/"
+  to = "/?"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "5"
+
+[[redirects]]
+  from = "/"
+  to = "/about/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "182"
+
+[[redirects]]
+  from = "/"
+  to = "/metrics/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "350"
+
+[[redirects]]
+  from = "/"
+  to = "/testimonials/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "431"
+
+[[redirects]]
+  from = "/"
+  to = "/photos/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "460"
+
+[[redirects]]
+  from = "/"
+  to = "/contact-us/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "647"
+
+[[redirects]]
+  from = "/"
+  to = "/implementation/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "681"
+
+[[redirects]]
+  from = "/"
+  to = "/donate/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "743"
+
+[[redirects]]
+  from = "/"
+  to = "/success/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "761"
+
+[[redirects]]
+  from = "/"
+  to = "/camps/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "801"
+
+[[redirects]]
+  from = "/"
+  to = "/locations/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "841"
+
+[[redirects]]
+  from = "/"
+  to = "/sponsors/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "869"
+
+[[redirects]]
+  from = "/"
+  to = "/expansion/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "904"
+
+[[redirects]]
+  from = "/"
+  to = "/news/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "953"
+
+[[redirects]]
+  from = "/"
+  to = "/instructors/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "1055"
+
+[[redirects]]
+  from = "/"
+  to = "/assemblies/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "1083"
+
+[[redirects]]
+  from = "/"
+  to = "/privacy/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "1178"
+
+[[redirects]]
+  from = "/"
+  to = "/terms/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "1187"
+
+[[redirects]]
+  from = "/"
+  to = "/graduations/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "1333"
+
+[[redirects]]
+  from = "/"
+  to = "/f4kbod/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "1414"
+
+[[redirects]]
+  from = "/"
+  to = "/march-2026/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "2427"
+
+[[redirects]]
+  from = "/"
+  to = "/june-2026/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "2475"
+
+[[redirects]]
+  from = "/"
+  to = "/october-2026/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "2526"
+
+[[redirects]]
+  from = "/"
+  to = "/december-2026/"
+  status = 301
+  force = true
+  [redirects.query]
+  p = "2538"
+
