@@ -1,6 +1,9 @@
 [build]
   publish = "."
   command = ""
+  # Exit 0 cancels the build Netlify starts from the linked GitHub app.
+  # A build hook is not cancelled, so the GitHub push webhook stays the publish.
+  ignore = "exit 0"
 
 [[headers]]
   for = "/*"

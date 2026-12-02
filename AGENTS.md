@@ -9,6 +9,9 @@ This repository is the static FACE4Kids site. Files are served from the reposito
 - Import `ecotto7/face4kids` with an empty build command and publish directory `.`.
 - `netlify.toml` stays at the repository root with `publish = "."`.
 - Deploys happen only by pushing to `main`. Do not run `netlify deploy`, `netlify deploy --prod`, or a deploy through the Netlify tools unless the site owner explicitly asks. Each production deploy spends credits from a shared monthly pool.
+- The Netlify project is `face4kids` at `https://face4kids.netlify.app`. Do not attach `face4kids.org` until the site owner asks.
+- A GitHub webhook on `ecotto7/face4kids` listens for `push` and calls the Netlify build hook named `GitHub main`, which publishes `main`.
+- `netlify.toml` sets `ignore = "exit 0"` so the linked GitHub app does not publish a second copy of the same push. Netlify does not cancel a build started by that build hook.
 - Do not turn on Netlify DNS, change nameservers, or attach `face4kids.org` unless the site owner asks. When they do, add the domain in Netlify first, keep DNS at the current provider, and leave email records alone. The primary domain is the apex `https://face4kids.org/` because the live site canonicalizes to the apex.
 
 ## Pages
